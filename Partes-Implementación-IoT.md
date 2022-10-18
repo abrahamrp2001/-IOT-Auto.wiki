@@ -58,18 +58,23 @@ Con esta instalación seremos capaces de obtener la información del sensor.
 Finalmente necesitamos configurar el software del dispositivo físico y como se realizará la conexión.
 
 Primero necesitamos definir las variables tanto de los puertos de conexión física, como la parte de conectividad con la plataforma.
+
 ![image](https://user-images.githubusercontent.com/48213179/196505732-ed28db5c-3a1e-45c0-a708-7bd1a3cc1a96.png)
 
 Despues de esto se configuran las funciones principales, estas son la creación del mensaje y la funcion de envío de mensaje.
+
 ![image](https://user-images.githubusercontent.com/48213179/196505885-db600ed6-3936-457e-9999-6821f2309650.png)
 
 Se escriben las funciones de inicio y finalización de mensajes.
+
 ![image](https://user-images.githubusercontent.com/48213179/196506140-17178087-4b5f-45b0-a7e8-27931cfb8f27.png)
 
 Por ultimo las funciones de mensaje recibido, inicio de conexión y una funcion de indicación de conexion y estado mediante un led.
+
 ![image](https://user-images.githubusercontent.com/48213179/196506530-41f6c878-fdbe-49d8-bcad-42e21c1cf52b.png)
 
 Con esto obtendremos al correr el programa los mensajes exitosos impresos en consola. 
+
 ![image](https://user-images.githubusercontent.com/48213179/196506660-7b148587-1d9d-4524-b0ee-672e35327221.png)
 
 # Referencias
